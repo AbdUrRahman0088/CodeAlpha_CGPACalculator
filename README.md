@@ -1,1 +1,1 @@
-# CodeAlpha_CGPACalculator
+# CGPACalculator
